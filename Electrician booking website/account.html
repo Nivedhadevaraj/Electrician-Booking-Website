@@ -1,0 +1,154 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Account page</title>
+    <link rel="stylesheet" href="css/account.css">
+</head>
+
+<body>
+    <!--nav bar-->
+    <section class="navbar">
+        <div class="first">
+            <img src="images/logo.png" width="100">
+            <p>Electric dreams</p>
+        </div>
+        <div class="firstbut">
+            <p>Call:+(91) 2315 76584</p>
+            <div class="one">
+                <h3>Book</h3>
+            </div>
+        </div>
+    </section>
+    <!--navbar 2-->
+    <section class="nav">
+        <div class="buton">
+            <button><img src="images/searchicon.PNG">Search Electricians</button>
+        </div>
+        <a href="index.html">Home</a>
+        <a href="service.html">Services</a>
+        <a href="emergencyelectrician.html">Emergency electrician</a>
+        <a href="about.html">About</a>
+        <a href="contactpage.html">Contact</a>
+        <a href="areas.html">Areas we service</a>
+        <a href="">Account</a>
+        <a href="checkoutpage.html">Cart</a>
+    </section>
+    <!--account page-->
+    <h1 class="heading">Account login or signin</h1>
+    <section class="form">
+        <div class="logo">
+            <img src="images/accountlogo.PNG">
+            <p>Log in to book your services.</p>
+        </div>
+
+        <label for="phone">Enter phone number</label><br><br>
+        <input type="text" id="phone" placeholder="Phone number" style="cursor:pointer">
+        <p class="min"><span style="color:orangered">Enter your number, we will send you a verification code</span></p>
+        <button id="loginBtn">Login</button>
+
+        <section id="alertBox" style="display:none;">
+            <p>Enter code sent to the phone number</p>
+            <p><u>0</u><u>1</u><u>3</u><u>4</u></p>
+            <p>Not received /<span style="color:orangered">Resend</span></p>
+            <div class="button">
+                <button id="backBtn">Back</button>
+                <button>Submit</button>
+            </div>
+        </section>
+    </section>
+
+    <script>
+        const phoneInput = document.getElementById("phone");
+        phoneInput.addEventListener("dblclick", () => {
+            phoneInput.value = "XXXX";
+        });
+
+        const loginBtn = document.getElementById("loginBtn");
+        const alertBox = document.getElementById("alertBox");
+        const backBtn = document.getElementById("backBtn");
+
+        loginBtn.addEventListener("click", () => {
+            alertBox.style.display = "block";
+            // Push state so browser back can close the alert
+            history.pushState({ alertOpen: true }, "");
+        });
+
+        backBtn.addEventListener("click", () => {
+            alertBox.style.display = "none";
+            // Go back in history
+            history.back();
+        });
+
+        // Detect browser back button
+        window.addEventListener("popstate", (event) => {
+            if (alertBox.style.display === "block") {
+                alertBox.style.display = "none";
+            }
+        });
+    </script>
+    <!--next form-->
+    <section class="nextform">
+        <h1>Signin with email or phone number</h1>
+        <section class="formnect">
+            <section class="left">
+                <label>Phone number</label><br><br>
+                <input type="number" id="left"  style="cursor:pointer"><br><br>
+                <button id="leftbut">Verify</button>
+            </section>
+            <hr>
+            <section class="right">
+                <label>Email address</label><br><br>
+                <input type="text" id="address"><br><br>
+                <label>Password</label><br><br>
+                <input type="text" id="pass"><br><br>
+                <button onclick="window.location.href ='index.html'" id="sign">Signin</button>
+            </section>
+        </section>
+    </section>
+
+    <script>
+        const phoneNumber = document.getElementById("left");
+        phoneNumber.addEventListener("dblclick", () => {
+            phoneNumber.value = "XXXXX XXXXX";
+        });
+    </script>
+    <!--last page-->
+    <section class="lastpage">
+        <div class="last">
+            <img src="images/logo.png" width="100" height="100">
+            Electroni dreams
+            <p>Voltaic electrical provides expert resident <br>commercial and emergency electrical services<br> across Perth</p>
+            <img src="images/last.PNG">
+        </div>
+        <div class="last">
+            <h1>Services</h1>
+            <p>Lighting</p>
+            <p>Private power poles</p>
+            <p>Smoke alarm</p>
+            <p>EV chargers</p>
+            <p>Air conditioning</p>
+            <p>Thermographic imaging</p>
+            <p>View all</p>
+        </div>
+         <div class="last">
+            <h1>Company</h1>
+            <p>About</p>
+            <p>Services Area</p>
+            <p>Contact</p>
+            <p>Reviews</p>
+            <p>Resources</p>
+            <p>Sitemap</p>
+        </div>
+        <div class="last">
+            <h1>Get in Touch</h1>
+            <p>Location:Chennai</p>
+            <p>phone:(+91)23432 87643</p>
+            <p>Support@electricdreams.com</p>
+        </div>
+    </section>
+</body>
+
+</html>

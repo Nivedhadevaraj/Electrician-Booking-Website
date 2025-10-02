@@ -1,0 +1,200 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>checkout page</title>
+    <link rel="stylesheet" href="css/checkout.css">
+</head>
+
+<body>
+    <!--nav bar-->
+    <section class="navbar">
+        <div class="first">
+            <img src="images/logo.png" width="100">
+            <p>Electric dreams</p>
+        </div>
+        <div class="firstbut">
+            <p>Call:+(91) 2315 76584</p>
+            <div class="one">
+                <h3>Book</h3>
+            </div>
+        </div>
+    </section>
+    <!--navbar 2-->
+    <section class="nav">
+        <div class="buton">
+            <button><img src="images/searchicon.PNG">Search Electricians</button>
+        </div>
+        <a href="index.html">Home</a>
+        <a href="service.html">Services</a>
+        <a href="emergencyelectrician.html">Emergency electrician</a>
+        <a href="about.html">About</a>
+        <a href="contactpage.html">Contact</a>
+        <a href="areas.html">Areas we service</a>
+        <a href="account.html">Account</a>
+        <a href="checkoutpage.html">Cart</a>
+    </section>
+    <!--checkout-->
+    <h1 class="heading">Checkout</h1>
+    <section class="checkout">
+        <div class="left">
+            <div class="one">
+                <img src="images/bulbholder.PNG">
+                <div class="txt">
+                    <h1>Bulb/tubelight holder installation</h1>
+                    <p>Light quantity:1</p>
+                    <p>Amount ₹109</p>
+                </div>
+            </div>
+            <hr>
+            <h2 class="heading">Payment summary</h2>
+            <div class="ones">
+                <div class="fees">
+                    <p>Item total</p>
+                    <p>Visitation fees</p>
+                    <p>Taxes and fees</p>
+                </div>
+                <div class="fees">
+                    <p>₹109</p>
+                    <p>₹60</p>
+                    <p>₹19</p>
+                </div>
+            </div>
+            <hr>
+            <div class="ones">
+                <p>Total Amount</p>
+                <p>₹188</p>
+            </div>
+            <hr>
+            <div class="ones">
+                <p>Amount to pay</p>
+                <p>₹188</p>
+            </div>
+            <br><br><br>
+            <div class="ones">
+                <h1>Delete</h1>
+                <h2>Proceed</h2>
+            </div>
+        </div>
+        <div class="right">
+            <h3 class="heading">Customer detail</h3>
+            <div class="name">
+                <div class="first">
+                    <label>First name</label>
+                    <input type="text" id="textname">
+                </div>
+                <div class="first">
+                    <label>Last name</label>
+                    <input type="text" id="txtname">
+                </div>
+            </div><br><br>
+            <div class="name">
+                <div class="first">
+                    <label>Email address</label>
+                    <input type="text" id="text">
+                </div>
+                <div class="first">
+                    <label>Phone number</label>
+                    <input type="number" id="numbername">
+                </div>
+            </div><br><br>
+            <label>Address</label>
+            <input type="text" id="textadd">
+            <h2 class="heading">Payment details</h2>
+            <div class="but">
+                <button id="buton">Pay with UPI</button><br>
+                <button id="butn">PAy with Net banking</button><br>
+                <button id="buton">Pay with card VISA</button><br>
+            </div>
+            <div class="submit">
+    <button id="butclick">Pay now</button>
+  </div>
+
+  <div id="buttondetails">
+    <p>Successfully completed</p>
+    <button onclick="window.location.href='index.html'">Back</button>
+  </div>
+        </div>
+    </section>
+    <script>
+    const button = document.getElementById("buton");
+
+    button.addEventListener("dblclick", () => {
+       if (button.style.backgroundColor === "orange") {
+                button.style.backgroundColor = "white"; // back to white
+            } else {
+                button.style.backgroundColor = "orange"; // set to orange
+            }
+        });
+
+    const buttn = document.getElementById("butn");
+
+    buttn.addEventListener("dblclick", () => {
+        if(buttn.style.backgroundColor === "orange"){
+             buttn.style.backgroundColor = "white"; // back to white
+            } else {
+                buttn.style.backgroundColor = "orange"; // set to orange
+            }
+        
+    });
+
+    const name=document.getElementById("textname");
+    name.addEventListener("dblclick",()=>{
+        name.value="XXX";
+    })
+     const lastname=document.getElementById("txtname");
+    lastname.addEventListener("dblclick",()=>{
+        lastname.value="XXXXXXX";
+    })
+     const address=document.getElementById("textadd");
+    address.addEventListener("dblclick",()=>{
+        address.value="30 s.s.p sreet";
+    })
+    const buttonclick = document.getElementById("butclick");
+    const buttondetails = document.getElementById("buttondetails");
+
+    buttonclick.addEventListener("click", () => {
+      buttondetails.style.display = "block"; // show div
+    });
+    
+</script>
+<!--last page-->
+    <section class="lastpage">
+        <div class="last">
+            <img src="images/logo.png" width="100" height="100">
+            Electroni dreams
+            <p>Voltaic electrical provides expert resident <br>commercial and emergency electrical services<br> across Perth</p>
+            <img src="images/last.PNG">
+        </div>
+        <div class="last">
+            <h1>Services</h1>
+            <p>Lighting</p>
+            <p>Private power poles</p>
+            <p>Smoke alarm</p>
+            <p>EV chargers</p>
+            <p>Air conditioning</p>
+            <p>Thermographic imaging</p>
+            <p>View all</p>
+        </div>
+         <div class="last">
+            <h1>Company</h1>
+            <p>About</p>
+            <p>Services Area</p>
+            <p>Contact</p>
+            <p>Reviews</p>
+            <p>Resources</p>
+            <p>Sitemap</p>
+        </div>
+        <div class="last">
+            <h1>Get in Touch</h1>
+            <p>Location:Chennai</p>
+            <p>phone:(+91)23432 87643</p>
+            <p>Support@electricdreams.com</p>
+        </div>
+    </section>
+</body>
+
+</html>
+

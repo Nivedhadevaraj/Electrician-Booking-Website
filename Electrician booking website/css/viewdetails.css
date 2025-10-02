@@ -1,0 +1,245 @@
+.body {
+    background-color: white;
+}
+
+/*nav bar1*/
+.navbar {
+    display: flex;
+    flex-direction: row;
+    gap: 800px;
+}
+
+.firstbut p {
+    background-color: #F65616;
+    color: white;
+    height: 30px;
+    width: 200px;
+    border-radius: 10px;
+    text-align: center;
+    padding-top: 10px;
+}
+
+.one h3 {
+    border: 1px solid #F65616;
+    color: #F65616;
+    width: 100px;
+    border-radius: 10px;
+    text-align: center;
+    padding-top: 10px;
+}
+
+.firstbut {
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+}
+
+.first p {
+    margin-top: -20px;
+    color: #F65616;
+}
+
+.first {
+    margin-top: -20px;
+}
+
+@media(max-width:767px) {
+    .navbar {
+        gap: 100px;
+    }
+}
+
+@media(min-width:767px) and (max-width:1024px) {
+    .navbar {
+        gap: 400px;
+    }
+}
+
+/*navbar 2*/
+.nav {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    background-color: #F65616;
+    color: white;
+    padding: 20px;
+}
+
+.buton button {
+    background-color: white;
+    width: 300px;
+    border-radius: 10px;
+    margin-left: 50px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+}
+
+@media(max-width:767px) {
+    .nav {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        font-size: 10px;
+    }
+}
+
+@media(min-width:767px) and (max-width:1024px) {
+    .buton button {
+        width: 150px;
+        font-size: 10px;
+    }
+
+    .nav {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        font-size: 10px;
+        padding-left: 200px;
+    }
+}
+/*next page*/
+.heading{
+    margin-left:100px;
+}
+.detailbox{
+    display:flex;
+    flex-direction:row;
+    gap:100px;
+    border:1px solid black;
+    width:1000px;
+    height:100%;
+    margin-left:200px;
+    border-radius:20px;
+}
+.thirdbox button{
+    width:200px;
+    height:30px;
+    margin:30px;
+    border-radius:20px;
+    background-color: #F65616;
+    color:white;
+}
+.next{
+    margin-left:150px;
+    display:flex;
+    flex-direction:row;
+}
+@media(min-width:767px) and (max-width:1024px){
+    .detailbox{
+        gap:0px;
+        margin-left:50px;
+        width:700px
+    }
+    .next{
+    margin-left:150px;
+    display:flex;
+    flex-direction:column;
+}
+}
+@media(max-width:767px){
+.detailbox{
+    flex-direction:column;
+    width:300px;
+    padding:30px;
+    gap:10px;
+}
+.next{
+    margin-left:150px;
+    display:flex;
+    flex-direction:column;
+}
+}
+/*frequently asked question*/
+    .greybox{
+        width:600px;
+        height:80px;background-color: rgb(240, 236, 236);
+        padding:5px;
+        margin-left:350px;
+        font-size:15px;
+        line-height:12px;
+        border-radius:10px;
+    }
+    .head{
+        text-align: center;
+    }
+    @media(max-width:767px){
+        .greybox{
+        margin-left:100px;
+    }
+}
+@media(min-width:767px) and (max-width:1024px){
+    .greybox{
+        margin-left:200px;
+    }
+}
+/*Customer saying*/
+    .customer{
+        
+        color:black;
+        padding:20px;
+        margin-top:30px;
+        line-height:15px;
+    }
+    .customerrate{
+            display:flex;
+        flex-direction:row;
+        gap:20px;
+    }.theboxx{
+        width:280px;
+        height:200px;
+        border:1px solid black;
+        background-color:white;
+        color:black;
+        border-radius:10px;
+        padding:10px;
+    }
+    .details{
+        display:flex;
+        flex-direction:row;
+        gap:20px;
+        line-height:10px;
+    }
+    @media(max-width:767px){
+        .customerrate{
+            flex-direction:column;
+            margin-left:200px;
+        }
+    }
+    @media(min-width:767px) and (max-width:1024px){
+        .customerrate{
+            flex-direction:column;
+            margin-left:300px;
+        }
+    }
+    /*last page*/
+.lastpage{
+    display:flex;
+    flex-direction:row;
+    gap:150px;
+    background-color: #F65616;
+    margin-top:50px;
+    color:white;
+    padding-left:50px;
+    line-height:20px;
+    padding-bottom:50px;
+    padding-top:50px;
+}
+.lastpage p{
+    margin:0px;
+}
+@media(max-width:767px){
+    .lastpage{
+        flex-direction:column;
+        gap:30px;
+        padding-left:200px;
+    }
+}
+@media(min-width:767px) and (max-width:1024px){
+    .lastpage{
+        gap:30px;
+    }
+}

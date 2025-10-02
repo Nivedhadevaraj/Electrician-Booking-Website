@@ -1,0 +1,219 @@
+.body {
+    background-color: white;
+}
+
+/*nav bar1*/
+.navbar {
+    display: flex;
+    flex-direction: row;
+    gap: 800px;
+}
+
+.firstbut p {
+    background-color: #F65616;
+    color: white;
+    height: 30px;
+    width: 200px;
+    border-radius: 10px;
+    text-align: center;
+    padding-top: 10px;
+}
+
+.one h3 {
+    border: 1px solid #F65616;
+    color: #F65616;
+    width: 100px;
+    border-radius: 10px;
+    text-align: center;
+    padding-top: 10px;
+}
+
+.firstbut {
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+}
+
+.first p {
+    margin-top: -20px;
+    color: #F65616;
+}
+
+.first {
+    margin-top: -20px;
+}
+
+@media(max-width:767px) {
+    .navbar {
+        gap: 100px;
+    }
+}
+
+@media(min-width:767px) and (max-width:1024px) {
+    .navbar {
+        gap: 400px;
+    }
+}
+
+/*navbar 2*/
+.nav {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    background-color: #F65616;
+    color: white;
+    padding: 20px;
+}
+
+.buton button {
+    background-color: white;
+    width: 300px;
+    border-radius: 10px;
+    margin-left: 50px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+}
+
+@media(max-width:767px) {
+    .nav {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        font-size: 10px;
+    }
+}
+
+@media(min-width:767px) and (max-width:1024px) {
+    .buton button {
+        width: 150px;
+        font-size: 10px;
+    }
+
+    .nav {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        font-size: 10px;
+        padding-left: 200px;
+    }
+}
+
+/*Account page*/
+.heading {
+    text-align: center;
+}
+
+.form {
+    border: 1px solid black;
+    border-radius: 20px;
+    margin-left: 450px;
+    width: 400px;
+    padding-left: 50px;
+}
+
+.logo {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.min {
+    font-size: 12px;
+}
+
+.form button {
+    margin: 30px;
+    background-color: #F65616;
+    color: white;
+    width: 100px;
+    height: 30px;
+    border: none;
+    border-radius: 20px;
+}
+
+.form button:hover {
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+}
+
+.buuton {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    margin-left: 10px;
+}
+
+#alertbox {
+    border: 2px solid black;
+    display: none; /* hidden initially */
+    padding: 20px;
+    width: fit-content;
+}
+/*nextfom details*/
+  .nextform {
+    border: 1px solid black;
+    border-radius: 20px;
+    width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+  }
+
+  .formnect {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: flex-start;
+  }
+
+  .left, .right {
+    flex: 1;
+  }
+
+  .nextform button {
+    border: none;
+    border-radius: 8px;
+    background: orangered;
+    color: white;
+    cursor: pointer;
+    width:100px;
+    height:30px;
+  }
+
+  button:hover {
+    background: orangered;
+  }
+  /*last page*/
+.lastpage{
+    display:flex;
+    flex-direction:row;
+    gap:150px;
+    background-color: #F65616;
+    margin-top:50px;
+    color:white;
+    padding-left:50px;
+    line-height:20px;
+    padding-bottom:50px;
+    padding-top:50px;
+}
+.lastpage p{
+    margin:0px;
+}
+@media(max-width:767px){
+    .lastpage{
+        flex-direction:column;
+        gap:30px;
+        padding-left:200px;
+    }
+}
+@media(min-width:767px) and (max-width:1024px){
+    .lastpage{
+        gap:30px;
+    }
+}
+
+  

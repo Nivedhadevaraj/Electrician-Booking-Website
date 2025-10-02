@@ -1,0 +1,365 @@
+.body {
+    background-color: white;
+}
+
+/*nav bar1*/
+.navbar {
+    display: flex;
+    flex-direction: row;
+    gap: 800px;
+}
+
+.firstbut p {
+    background-color: #F65616;
+    color: white;
+    height: 30px;
+    width: 200px;
+    border-radius: 10px;
+    text-align: center;
+    padding-top: 10px;
+}
+
+.one h3 {
+    border: 1px solid #F65616;
+    color: #F65616;
+    width: 100px;
+    border-radius: 10px;
+    text-align: center;
+    padding-top: 10px;
+}
+
+.firstbut {
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+}
+
+.first p {
+    margin-top: -20px;
+    color: #F65616;
+}
+
+.first {
+    margin-top: -20px;
+}
+
+@media(max-width:767px) {
+    .navbar {
+        gap: 100px;
+    }
+}
+
+@media(min-width:767px) and (max-width:1024px) {
+    .navbar {
+        gap: 400px;
+    }
+}
+
+/*navbar 2*/
+.nav {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    background-color: #F65616;
+    color: white;
+    padding: 20px;
+}
+
+.but0on button {
+    background-color: white;
+    width: 300px;
+    border-radius: 10px;
+    margin-left: 50px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+}
+
+@media(max-width:767px) {
+    .nav {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        font-size: 10px;
+    }
+}
+
+@media(min-width:767px) and (max-width:1024px) {
+    .buton button {
+        width: 150px;
+        font-size: 10px;
+    }
+
+    .nav {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        font-size: 10px;
+        padding-left: 200px;
+    }
+}
+
+/*emergency background*/
+.emergency img {
+    width: 100%;
+    height: 500px;
+}
+
+/*next to background image*/
+.gal {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+.gal button:hover{
+    background-color: white;
+    color:black;
+    border:1px solid black;
+}
+
+.emerdetails {
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+    margin-left: 100px;
+}
+
+.emer {
+    width: 500px;
+}
+
+.gal button {
+    width: 200px;
+    height: 30px;
+    background-color: #F65616;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    margin-top: 100px;
+}
+
+.emergen {
+    width: 500px;
+    height: 100%;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px;
+    background-color: blue;
+    color: white;
+}
+
+.box {
+    width: 400px;
+    height: 30px;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: white;
+    color: black;
+}
+
+.emergen button {
+    background-color: #F65616;
+    color: white;
+    margin: 20px;
+    height: 40px;
+    width: 200px;
+    font-size: 20px;
+    margin-left: 150px;
+    border-radius: 20px;
+    border: none;
+}
+.emergen button:hover{
+    background-color: white;
+    color:black;
+    border:1px solid black;
+}
+
+@media(max-width:767px) {
+    .emerdetails {
+        flex-direction: column;
+        margin-left: 10px;
+    }
+}
+
+@media(min-width:767px) and (max-width:1024px) {
+    .emerdetails {
+        gap: 30px;
+        margin-left: 50px;
+    }
+
+    .emergen {
+        width: 300px;
+    }
+
+    .box {
+        width: 150px;
+    }
+
+    .gal {
+        flex-direction: column;
+    }
+
+    .emergen button {
+        margin-left: 50px;
+    }
+}
+
+/*why choose*/
+.choose {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    margin-left: 100px;
+}
+
+.boxx {
+    border: 3px solid brown;
+    width: 200px;
+    border-radius: 20px;
+    height: 150px;
+    text-align: center;
+    padding: 5px;
+}
+
+@media(max-width:767px) {
+    .choose {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(min-width:767px) and (max-width:1024px) {
+    .choose {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/*quality workmanship*/
+.quality {
+    display: flex;
+    flex-direction: row;
+    gap: 0px;
+    margin: 30px;
+}
+
+.work {
+    background-color: blue;
+    color: white;
+    width: 700px;
+    padding: 20px;
+    text-align: center;
+}
+
+.buton {
+    display: flex;
+    flex-direction: row;
+    gap: 150px;
+    margin-left: 50px;
+}
+
+.buton button {
+    width: 150px;
+    height: 50px;
+    background-color: #F65616;
+    color: white;
+    border-radius: 20px;
+}
+.buton button:hover{
+    background-color: white;
+    color:black;
+    border:1px solid black;
+}
+
+@media(max-width:767px) {
+    .quality {
+        flex-direction: column;
+    }
+
+    .workman img {
+        margin-left: 100px;
+    }
+}
+
+@media(min-width:767px) and (max-width:1024px) {
+    .quality {
+        flex-direction: column;
+        margin-left: 100px;
+    }
+
+    .workman img {
+        margin-left: 100px;
+    }
+}
+
+/* orange barbutton*/
+.barbutton {
+    display: flex;
+    flex-direction: row;
+    gap: 150px;
+    margin-left: 100px;
+    margin-right: 100px;
+    height: 100%;
+    font-size: 30px;
+    color: white;
+    background-color: #F65616;
+    border-radius: 10px;
+    padding: 30px;
+    padding-left: 80px;
+    margin-top: 50px;
+}
+
+.barbutton button {
+    width: 300px;
+    height: 50px;
+    font-size: 20px;
+    border-radius: 20px;
+}
+
+@media(max-width:767px) {
+    .barbutton {
+        gap: 50px;
+    }
+}
+
+/*signs you need*/
+.sign {
+    background-color: blue;
+    color: white;
+    text-align: center;
+    margin: 100px;
+    padding: 50px;
+    line-height: 20px;
+    font-size: 15px;
+}
+/*last page*/
+.lastpage{
+    display:flex;
+    flex-direction:row;
+    gap:150px;
+    background-color: #F65616;
+    margin-top:50px;
+    color:white;
+    padding-left:50px;
+    line-height:20px;
+    padding-bottom:50px;
+    padding-top:50px;
+}
+.lastpage p{
+    margin:0px;
+}
+@media(max-width:767px){
+    .lastpage{
+        flex-direction:column;
+        gap:30px;
+        padding-left:200px;
+    }
+}
+@media(min-width:767px) and (max-width:1024px){
+    .lastpage{
+        gap:30px;
+    }
+}
